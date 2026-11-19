@@ -1,8 +1,8 @@
 import { Inject, Injectable } from '@nestjs/common';
 import { TEXT_REPOSITORY } from '../../domain/ports/text.repository.js';
 import type { TextRepository } from '../../domain/ports/text.repository.js';
-import { TextDetailDto } from '../dtos/text-detail.dto.js';
-import {textDetailMapper} from '../mappers/text-detail.mapper.js';
+import { TextSummaryDto } from '../dtos/text-summary.dto.js';
+import { textSummaryMapper } from '../mappers/text-summary.mapper.js';
 
 @Injectable()
 export class ListOwnedTextsUseCase {
@@ -11,8 +11,11 @@ export class ListOwnedTextsUseCase {
     private readonly textRepository: TextRepository,
   ) {}
 
-  async execute(ownerId: string): Promise<TextDetailDto[]> {
+  async execute(ownerId: string): Promise<{ texts: TextSummaryDto[] }> {
     const texts = await this.textRepository.findOwned(ownerId);
-    return texts.map((text) => textDetailMapper(text));
+    const catalogItems = texts.map((text) => textSummaryMapper(text));
+    return {
+      texts: catalogItems,
+    };
   }
 }
