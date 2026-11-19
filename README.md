@@ -21,3 +21,24 @@ Este índice aponta para os documentos de referência do MVP. Os artefatos disti
 | Próximas tarefas e progresso | `ImplementationPlan.md` |
 
 Quando houver divergência, atualizar o documento proprietário do assunto e os demais documentos afetados na mesma revisão. Evitar copiar grandes trechos de um documento para outro; usar referências cruzadas.
+
+
+
+# Frontend stack decisions
+## React
+Build the user interface
+
+## TypeScript
+Type-safe components and API contracts
+
+## Vite
+Development server and production build
+
+## React Router
+Navigate between the text list and reading page
+
+## TanStack Query
+Fetch API data and handle loading, caching, and errors
+
+## CSS Modules or regular CSS
+Simple styling, without adding a UI framework yet
