@@ -10,11 +10,14 @@ Backend
 [ ] Verify that a user cannot retrieve another user's private text.
 
 Frontend
-[ ] Inspect the existing frontendWeb setup
-[ ] Create the text catalog page
-[ ] Create the reading page with furigana
-[ ] Connect the pages to the Reader API
-[ ] Add loading, empty, and error states
+[x] Configure React Router.
+[x] Configure TanStack Query.
+[x] Implement the HTTP client.
+[ ] Implement Reader API functions.
+[ ] Create the text catalog page.
+[ ] Create the reading page.
+[ ] Implement furigana rendering.
+[ ] Add loading, empty, and error states.
 
 Integration
 [ ] Run backend and frontend together
