@@ -1,3 +1,4 @@
+import { ReaderTextCard } from "../components/ReaderTextCard";
 import { useReaderTexts } from "../hooks/useReaderTexts";
 import { Link } from "react-router";
 
@@ -17,17 +18,15 @@ export function ReaderCatalogPage() {
         
   }
   
-//   if (data.texts.length === 0) {
-//       return <div>No texts available.</div>;
-//   }
+  if (data.texts.length === 0) {
+      return <div>No texts available.</div>;
+  }
 
   return (
     <div>
       <h1>Reader Catalog</h1>
       {data.texts.map((text) => (
-        <div key={text.id}>
-          <h2>{text.title}</h2>
-        </div>
+        <ReaderTextCard key={text.id} text={text} />
       ))}
     </div>
   );

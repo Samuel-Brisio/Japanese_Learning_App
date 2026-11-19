@@ -1,6 +1,5 @@
 import { createBrowserRouter, Navigate, Outlet } from "react-router-dom";
 
-import { TextListPage } from "../features/reader/pages/CatalogPage";
 import { ReadTextPage } from "../features/reader/pages/ReaderPage";
 import { ReaderCatalogPage } from "../features/reader/pages/ReaderCatalogPage";
 

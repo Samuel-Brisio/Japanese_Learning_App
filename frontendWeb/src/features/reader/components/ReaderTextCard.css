@@ -1,0 +1,25 @@
+.reader-text-card {
+  display: block;
+  padding: 20px;
+  margin: 10px 20px;
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+
+  /* Remove default link styling */
+  text-decoration: none;
+  color: inherit;
+
+  /* Hover animation */
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.reader-text-card:hover {
+  transform: translateY(-3px);      
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+}
+
+.reader-text-card:focus-visible {
+  outline: 2px solid #2563eb;
+  outline-offset: 3px;
+}
