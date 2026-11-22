@@ -1,6 +1,6 @@
 import { createBrowserRouter, Navigate, Outlet } from "react-router-dom";
 
-import { ReadTextPage } from "../features/reader/pages/ReaderPage";
+import { ReaderTextPage } from "../features/reader/pages/ReaderTextPage";
 import { ReaderCatalogPage } from "../features/reader/pages/ReaderCatalogPage";
 
 function AppLayout() {
@@ -22,7 +22,7 @@ export const router = createBrowserRouter([
       },
       {
         path: "texts/:textId",
-        element: <ReadTextPage />,
+        element: <ReaderTextPage />,
       },
     ],
   },

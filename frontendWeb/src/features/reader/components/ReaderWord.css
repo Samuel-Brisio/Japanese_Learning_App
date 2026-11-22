@@ -1,0 +1,13 @@
+.reader-word {
+  display: inline-block;
+  position: relative;
+  /* cursor: pointer; */
+  /* padding: 2px 4px; */
+  border-radius: 4px;
+  transition: background-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.reader-word:hover {
+  background-color: #f3f4f6;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
