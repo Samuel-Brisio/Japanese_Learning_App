@@ -1,0 +1,15 @@
+conjugationTypeMapper = {
+    '下一段-マ行': 'Lower ichidan conjugation (ma-row)',
+    '助動詞-タ': 'Auxiliary (ta)',
+    '助動詞-デス': 'Auxiliary (desu)',
+    '五段-ラ行': 'Godan conjugation (ra-row)',
+    '助動詞-ダ': 'Auxiliary (da)',
+    '助動詞-マス': 'Auxiliary (masu)',
+    '五段-カ行': 'Godan conjugation (ka-row)',
+    '五段-サ行': 'Godan conjugation (sa-row)',
+    '形容詞': 'I-adjective conjugation',
+    '五段-ガ行': 'Godan conjugation (ga-row)',
+    'サ行変格': 'Suru irregular conjugation',
+    '五段-マ行': 'Godan conjugation (ma-row)',
+    '下一段-バ行': 'Lower ichidan conjugation (ba-row)',
+}
