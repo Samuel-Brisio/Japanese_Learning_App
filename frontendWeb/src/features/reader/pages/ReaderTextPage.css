@@ -1,0 +1,33 @@
+.reader-layout {
+  display: flex;
+  flex-direction: column;
+  flex-wrap: wrap;
+  /* height: 100%; */
+}
+
+.reader-header {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    justify-content: space-evenly;
+    align-items: center;
+    padding: 20px 40px;
+}
+
+.reader-content {
+    display: flex;
+    flex-direction: row;
+}
+
+.reader-text {
+    flex: 1;
+    min-width: 0;
+    overflow-y: auto;
+}
+
+.reader-sidebar {
+    width: 350px;
+    flex-shrink: 0;
+    overflow-y: auto;
+    border-left: 1px solid #ddd;
+}

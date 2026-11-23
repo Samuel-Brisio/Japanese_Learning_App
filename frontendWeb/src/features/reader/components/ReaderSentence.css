@@ -1,5 +1,5 @@
 .reader-sentence {
-  display: block;
+  /* display: block flex; */
   padding: 5px 60px;
   text-align: left;
 }
