@@ -44,7 +44,6 @@ def process_document(document: dict):
     out['title'] = {'content': document["title"], 'tokens': process_text(document["title"])}
     out['text'] = {}
     for sentence_id, sentence in document["text"].items():
-        print(f"\n{sentence_id}: {sentence}")
         out['text'][sentence_id] = {'content': sentence, 'tokens': process_text(sentence)}
     return out
 

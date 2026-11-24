@@ -10,5 +10,6 @@ partOfSpeechMapper = {
     "感動詞": "interjection",
     "補助記号": "supplementary symbol",
     "接尾辞": "suffix",
-    "接頭辞": "prefix"
+    "接頭辞": "prefix",
+    "代名詞": 'pronoun',
 }

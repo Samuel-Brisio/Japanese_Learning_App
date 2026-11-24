@@ -1,11 +1,11 @@
 {
   "title": {
-    "content": "昨日の出来事",
+    "content": "動詞の形のテスト",
     "tokens": [
       {
-        "surface": "昨日",
-        "lemma": "昨日",
-        "reading": "キノウ",
+        "surface": "動詞",
+        "lemma": "動詞",
+        "reading": "ドウシ",
         "partOfSpeech": {
           "raw": "名詞",
           "translated": "noun"
@@ -37,9 +37,43 @@
         }
       },
       {
-        "surface": "出来事",
-        "lemma": "出来事",
-        "reading": "デキゴト",
+        "surface": "形",
+        "lemma": "形",
+        "reading": "カタチ",
+        "partOfSpeech": {
+          "raw": "名詞",
+          "translated": "noun"
+        },
+        "conjugationType": {
+          "raw": "*",
+          "translated": null
+        },
+        "conjugationForm": {
+          "raw": "*",
+          "translated": null
+        }
+      },
+      {
+        "surface": "の",
+        "lemma": "の",
+        "reading": "ノ",
+        "partOfSpeech": {
+          "raw": "助詞",
+          "translated": "particle"
+        },
+        "conjugationType": {
+          "raw": "*",
+          "translated": null
+        },
+        "conjugationForm": {
+          "raw": "*",
+          "translated": null
+        }
+      },
+      {
+        "surface": "テスト",
+        "lemma": "テスト-test",
+        "reading": "テスト",
         "partOfSpeech": {
           "raw": "名詞",
           "translated": "noun"
@@ -57,7 +91,272 @@
   },
   "text": {
     "s1": {
-      "content": "昨日、友達と図書館で日本語の本を読んでから、近くのレストランで夕食を食べました。",
+      "content": "私は毎朝パンを食べる。",
+      "tokens": [
+        {
+          "surface": "私",
+          "lemma": "私-代名詞",
+          "reading": "ワタクシ",
+          "partOfSpeech": {
+            "raw": "代名詞",
+            "translated": "pronoun"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        },
+        {
+          "surface": "は",
+          "lemma": "は",
+          "reading": "ハ",
+          "partOfSpeech": {
+            "raw": "助詞",
+            "translated": "particle"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        },
+        {
+          "surface": "毎朝",
+          "lemma": "毎朝",
+          "reading": "マイアサ",
+          "partOfSpeech": {
+            "raw": "名詞",
+            "translated": "noun"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        },
+        {
+          "surface": "パン",
+          "lemma": "パン-pao",
+          "reading": "パン",
+          "partOfSpeech": {
+            "raw": "名詞",
+            "translated": "noun"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        },
+        {
+          "surface": "を",
+          "lemma": "を",
+          "reading": "ヲ",
+          "partOfSpeech": {
+            "raw": "助詞",
+            "translated": "particle"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        },
+        {
+          "surface": "食べる",
+          "lemma": "食べる",
+          "reading": "タベル",
+          "partOfSpeech": {
+            "raw": "動詞",
+            "translated": "verb"
+          },
+          "conjugationType": {
+            "raw": "下一段-バ行",
+            "translated": "Lower ichidan conjugation (ba-row)"
+          },
+          "conjugationForm": {
+            "raw": "終止形-一般",
+            "translated": "Terminal form (general)"
+          }
+        },
+        {
+          "surface": "。",
+          "lemma": "。",
+          "reading": "*",
+          "partOfSpeech": {
+            "raw": "補助記号",
+            "translated": "supplementary symbol"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        }
+      ]
+    },
+    "s2": {
+      "content": "私は毎朝パンを食べます。",
+      "tokens": [
+        {
+          "surface": "私",
+          "lemma": "私-代名詞",
+          "reading": "ワタクシ",
+          "partOfSpeech": {
+            "raw": "代名詞",
+            "translated": "pronoun"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        },
+        {
+          "surface": "は",
+          "lemma": "は",
+          "reading": "ハ",
+          "partOfSpeech": {
+            "raw": "助詞",
+            "translated": "particle"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        },
+        {
+          "surface": "毎朝",
+          "lemma": "毎朝",
+          "reading": "マイアサ",
+          "partOfSpeech": {
+            "raw": "名詞",
+            "translated": "noun"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        },
+        {
+          "surface": "パン",
+          "lemma": "パン-pao",
+          "reading": "パン",
+          "partOfSpeech": {
+            "raw": "名詞",
+            "translated": "noun"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        },
+        {
+          "surface": "を",
+          "lemma": "を",
+          "reading": "ヲ",
+          "partOfSpeech": {
+            "raw": "助詞",
+            "translated": "particle"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        },
+        {
+          "surface": "食べ",
+          "lemma": "食べる",
+          "reading": "タベ",
+          "partOfSpeech": {
+            "raw": "動詞",
+            "translated": "verb"
+          },
+          "conjugationType": {
+            "raw": "下一段-バ行",
+            "translated": "Lower ichidan conjugation (ba-row)"
+          },
+          "conjugationForm": {
+            "raw": "連用形-一般",
+            "translated": "Continuative form (general)"
+          }
+        },
+        {
+          "surface": "ます",
+          "lemma": "ます",
+          "reading": "マス",
+          "partOfSpeech": {
+            "raw": "助動詞",
+            "translated": "auxiliary"
+          },
+          "conjugationType": {
+            "raw": "助動詞-マス",
+            "translated": "Auxiliary (masu)"
+          },
+          "conjugationForm": {
+            "raw": "終止形-一般",
+            "translated": "Terminal form (general)"
+          }
+        },
+        {
+          "surface": "。",
+          "lemma": "。",
+          "reading": "*",
+          "partOfSpeech": {
+            "raw": "補助記号",
+            "translated": "supplementary symbol"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        }
+      ]
+    },
+    "s3": {
+      "content": "昨日、私はパンを食べました。",
       "tokens": [
         {
           "surface": "昨日",
@@ -94,12 +393,12 @@
           }
         },
         {
-          "surface": "友達",
-          "lemma": "友達",
-          "reading": "トモダチ",
+          "surface": "私",
+          "lemma": "私-代名詞",
+          "reading": "ワタクシ",
           "partOfSpeech": {
-            "raw": "名詞",
-            "translated": "noun"
+            "raw": "代名詞",
+            "translated": "pronoun"
           },
           "conjugationType": {
             "raw": "*",
@@ -111,60 +410,9 @@
           }
         },
         {
-          "surface": "と",
-          "lemma": "と",
-          "reading": "ト",
-          "partOfSpeech": {
-            "raw": "助詞",
-            "translated": "particle"
-          },
-          "conjugationType": {
-            "raw": "*",
-            "translated": null
-          },
-          "conjugationForm": {
-            "raw": "*",
-            "translated": null
-          }
-        },
-        {
-          "surface": "図書",
-          "lemma": "図書",
-          "reading": "トショ",
-          "partOfSpeech": {
-            "raw": "名詞",
-            "translated": "noun"
-          },
-          "conjugationType": {
-            "raw": "*",
-            "translated": null
-          },
-          "conjugationForm": {
-            "raw": "*",
-            "translated": null
-          }
-        },
-        {
-          "surface": "館",
-          "lemma": "館",
-          "reading": "カン",
-          "partOfSpeech": {
-            "raw": "接尾辞",
-            "translated": "suffix"
-          },
-          "conjugationType": {
-            "raw": "*",
-            "translated": null
-          },
-          "conjugationForm": {
-            "raw": "*",
-            "translated": null
-          }
-        },
-        {
-          "surface": "で",
-          "lemma": "で",
-          "reading": "デ",
+          "surface": "は",
+          "lemma": "は",
+          "reading": "ハ",
           "partOfSpeech": {
             "raw": "助詞",
             "translated": "particle"
@@ -179,230 +427,9 @@
           }
         },
         {
-          "surface": "日本",
-          "lemma": "日本",
-          "reading": "ニッポン",
-          "partOfSpeech": {
-            "raw": "名詞",
-            "translated": "noun"
-          },
-          "conjugationType": {
-            "raw": "*",
-            "translated": null
-          },
-          "conjugationForm": {
-            "raw": "*",
-            "translated": null
-          }
-        },
-        {
-          "surface": "語",
-          "lemma": "語",
-          "reading": "ゴ",
-          "partOfSpeech": {
-            "raw": "名詞",
-            "translated": "noun"
-          },
-          "conjugationType": {
-            "raw": "*",
-            "translated": null
-          },
-          "conjugationForm": {
-            "raw": "*",
-            "translated": null
-          }
-        },
-        {
-          "surface": "の",
-          "lemma": "の",
-          "reading": "ノ",
-          "partOfSpeech": {
-            "raw": "助詞",
-            "translated": "particle"
-          },
-          "conjugationType": {
-            "raw": "*",
-            "translated": null
-          },
-          "conjugationForm": {
-            "raw": "*",
-            "translated": null
-          }
-        },
-        {
-          "surface": "本",
-          "lemma": "本",
-          "reading": "ホン",
-          "partOfSpeech": {
-            "raw": "名詞",
-            "translated": "noun"
-          },
-          "conjugationType": {
-            "raw": "*",
-            "translated": null
-          },
-          "conjugationForm": {
-            "raw": "*",
-            "translated": null
-          }
-        },
-        {
-          "surface": "を",
-          "lemma": "を",
-          "reading": "ヲ",
-          "partOfSpeech": {
-            "raw": "助詞",
-            "translated": "particle"
-          },
-          "conjugationType": {
-            "raw": "*",
-            "translated": null
-          },
-          "conjugationForm": {
-            "raw": "*",
-            "translated": null
-          }
-        },
-        {
-          "surface": "読ん",
-          "lemma": "読む",
-          "reading": "ヨン",
-          "partOfSpeech": {
-            "raw": "動詞",
-            "translated": "verb"
-          },
-          "conjugationType": {
-            "raw": "五段-マ行",
-            "translated": "Godan conjugation (ma-row)"
-          },
-          "conjugationForm": {
-            "raw": "連用形-撥音便",
-            "translated": "Continuative form (hatsuonbin)"
-          }
-        },
-        {
-          "surface": "で",
-          "lemma": "て",
-          "reading": "デ",
-          "partOfSpeech": {
-            "raw": "助詞",
-            "translated": "particle"
-          },
-          "conjugationType": {
-            "raw": "*",
-            "translated": null
-          },
-          "conjugationForm": {
-            "raw": "*",
-            "translated": null
-          }
-        },
-        {
-          "surface": "から",
-          "lemma": "から",
-          "reading": "カラ",
-          "partOfSpeech": {
-            "raw": "助詞",
-            "translated": "particle"
-          },
-          "conjugationType": {
-            "raw": "*",
-            "translated": null
-          },
-          "conjugationForm": {
-            "raw": "*",
-            "translated": null
-          }
-        },
-        {
-          "surface": "、",
-          "lemma": "、",
-          "reading": "*",
-          "partOfSpeech": {
-            "raw": "補助記号",
-            "translated": "supplementary symbol"
-          },
-          "conjugationType": {
-            "raw": "*",
-            "translated": null
-          },
-          "conjugationForm": {
-            "raw": "*",
-            "translated": null
-          }
-        },
-        {
-          "surface": "近く",
-          "lemma": "近く",
-          "reading": "チカク",
-          "partOfSpeech": {
-            "raw": "名詞",
-            "translated": "noun"
-          },
-          "conjugationType": {
-            "raw": "*",
-            "translated": null
-          },
-          "conjugationForm": {
-            "raw": "*",
-            "translated": null
-          }
-        },
-        {
-          "surface": "の",
-          "lemma": "の",
-          "reading": "ノ",
-          "partOfSpeech": {
-            "raw": "助詞",
-            "translated": "particle"
-          },
-          "conjugationType": {
-            "raw": "*",
-            "translated": null
-          },
-          "conjugationForm": {
-            "raw": "*",
-            "translated": null
-          }
-        },
-        {
-          "surface": "レストラン",
-          "lemma": "レストラン-restaurant",
-          "reading": "レストラン",
-          "partOfSpeech": {
-            "raw": "名詞",
-            "translated": "noun"
-          },
-          "conjugationType": {
-            "raw": "*",
-            "translated": null
-          },
-          "conjugationForm": {
-            "raw": "*",
-            "translated": null
-          }
-        },
-        {
-          "surface": "で",
-          "lemma": "で",
-          "reading": "デ",
-          "partOfSpeech": {
-            "raw": "助詞",
-            "translated": "particle"
-          },
-          "conjugationType": {
-            "raw": "*",
-            "translated": null
-          },
-          "conjugationForm": {
-            "raw": "*",
-            "translated": null
-          }
-        },
-        {
-          "surface": "夕食",
-          "lemma": "夕食",
-          "reading": "ユウショク",
+          "surface": "パン",
+          "lemma": "パン-pao",
+          "reading": "パン",
           "partOfSpeech": {
             "raw": "名詞",
             "translated": "noun"
@@ -482,6 +509,3728 @@
           "conjugationForm": {
             "raw": "終止形-一般",
             "translated": "Terminal form (general)"
+          }
+        },
+        {
+          "surface": "。",
+          "lemma": "。",
+          "reading": "*",
+          "partOfSpeech": {
+            "raw": "補助記号",
+            "translated": "supplementary symbol"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        }
+      ]
+    },
+    "s4": {
+      "content": "今日は肉を食べません。",
+      "tokens": [
+        {
+          "surface": "今日",
+          "lemma": "今日",
+          "reading": "キョウ",
+          "partOfSpeech": {
+            "raw": "名詞",
+            "translated": "noun"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        },
+        {
+          "surface": "は",
+          "lemma": "は",
+          "reading": "ハ",
+          "partOfSpeech": {
+            "raw": "助詞",
+            "translated": "particle"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        },
+        {
+          "surface": "肉",
+          "lemma": "肉",
+          "reading": "ニク",
+          "partOfSpeech": {
+            "raw": "名詞",
+            "translated": "noun"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        },
+        {
+          "surface": "を",
+          "lemma": "を",
+          "reading": "ヲ",
+          "partOfSpeech": {
+            "raw": "助詞",
+            "translated": "particle"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        },
+        {
+          "surface": "食べ",
+          "lemma": "食べる",
+          "reading": "タベ",
+          "partOfSpeech": {
+            "raw": "動詞",
+            "translated": "verb"
+          },
+          "conjugationType": {
+            "raw": "下一段-バ行",
+            "translated": "Lower ichidan conjugation (ba-row)"
+          },
+          "conjugationForm": {
+            "raw": "連用形-一般",
+            "translated": "Continuative form (general)"
+          }
+        },
+        {
+          "surface": "ませ",
+          "lemma": "ます",
+          "reading": "マセ",
+          "partOfSpeech": {
+            "raw": "助動詞",
+            "translated": "auxiliary"
+          },
+          "conjugationType": {
+            "raw": "助動詞-マス",
+            "translated": "Auxiliary (masu)"
+          },
+          "conjugationForm": {
+            "raw": "未然形-一般",
+            "translated": "Irrealis form (general)"
+          }
+        },
+        {
+          "surface": "ん",
+          "lemma": "ず",
+          "reading": "ン",
+          "partOfSpeech": {
+            "raw": "助動詞",
+            "translated": "auxiliary"
+          },
+          "conjugationType": {
+            "raw": "助動詞-ヌ",
+            "translated": "Auxiliary (nu)"
+          },
+          "conjugationForm": {
+            "raw": "終止形-撥音便",
+            "translated": "Terminal form (hatsuonbin)"
+          }
+        },
+        {
+          "surface": "。",
+          "lemma": "。",
+          "reading": "*",
+          "partOfSpeech": {
+            "raw": "補助記号",
+            "translated": "supplementary symbol"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        }
+      ]
+    },
+    "s5": {
+      "content": "昨日は肉を食べませんでした。",
+      "tokens": [
+        {
+          "surface": "昨日",
+          "lemma": "昨日",
+          "reading": "キノウ",
+          "partOfSpeech": {
+            "raw": "名詞",
+            "translated": "noun"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        },
+        {
+          "surface": "は",
+          "lemma": "は",
+          "reading": "ハ",
+          "partOfSpeech": {
+            "raw": "助詞",
+            "translated": "particle"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        },
+        {
+          "surface": "肉",
+          "lemma": "肉",
+          "reading": "ニク",
+          "partOfSpeech": {
+            "raw": "名詞",
+            "translated": "noun"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        },
+        {
+          "surface": "を",
+          "lemma": "を",
+          "reading": "ヲ",
+          "partOfSpeech": {
+            "raw": "助詞",
+            "translated": "particle"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        },
+        {
+          "surface": "食べ",
+          "lemma": "食べる",
+          "reading": "タベ",
+          "partOfSpeech": {
+            "raw": "動詞",
+            "translated": "verb"
+          },
+          "conjugationType": {
+            "raw": "下一段-バ行",
+            "translated": "Lower ichidan conjugation (ba-row)"
+          },
+          "conjugationForm": {
+            "raw": "連用形-一般",
+            "translated": "Continuative form (general)"
+          }
+        },
+        {
+          "surface": "ませ",
+          "lemma": "ます",
+          "reading": "マセ",
+          "partOfSpeech": {
+            "raw": "助動詞",
+            "translated": "auxiliary"
+          },
+          "conjugationType": {
+            "raw": "助動詞-マス",
+            "translated": "Auxiliary (masu)"
+          },
+          "conjugationForm": {
+            "raw": "未然形-一般",
+            "translated": "Irrealis form (general)"
+          }
+        },
+        {
+          "surface": "ん",
+          "lemma": "ず",
+          "reading": "ン",
+          "partOfSpeech": {
+            "raw": "助動詞",
+            "translated": "auxiliary"
+          },
+          "conjugationType": {
+            "raw": "助動詞-ヌ",
+            "translated": "Auxiliary (nu)"
+          },
+          "conjugationForm": {
+            "raw": "終止形-撥音便",
+            "translated": "Terminal form (hatsuonbin)"
+          }
+        },
+        {
+          "surface": "でし",
+          "lemma": "です",
+          "reading": "デシ",
+          "partOfSpeech": {
+            "raw": "助動詞",
+            "translated": "auxiliary"
+          },
+          "conjugationType": {
+            "raw": "助動詞-デス",
+            "translated": "Auxiliary (desu)"
+          },
+          "conjugationForm": {
+            "raw": "連用形-一般",
+            "translated": "Continuative form (general)"
+          }
+        },
+        {
+          "surface": "た",
+          "lemma": "た",
+          "reading": "タ",
+          "partOfSpeech": {
+            "raw": "助動詞",
+            "translated": "auxiliary"
+          },
+          "conjugationType": {
+            "raw": "助動詞-タ",
+            "translated": "Auxiliary (ta)"
+          },
+          "conjugationForm": {
+            "raw": "終止形-一般",
+            "translated": "Terminal form (general)"
+          }
+        },
+        {
+          "surface": "。",
+          "lemma": "。",
+          "reading": "*",
+          "partOfSpeech": {
+            "raw": "補助記号",
+            "translated": "supplementary symbol"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        }
+      ]
+    },
+    "s6": {
+      "content": "私は魚を食べない。",
+      "tokens": [
+        {
+          "surface": "私",
+          "lemma": "私-代名詞",
+          "reading": "ワタクシ",
+          "partOfSpeech": {
+            "raw": "代名詞",
+            "translated": "pronoun"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        },
+        {
+          "surface": "は",
+          "lemma": "は",
+          "reading": "ハ",
+          "partOfSpeech": {
+            "raw": "助詞",
+            "translated": "particle"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        },
+        {
+          "surface": "魚",
+          "lemma": "魚",
+          "reading": "サカナ",
+          "partOfSpeech": {
+            "raw": "名詞",
+            "translated": "noun"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        },
+        {
+          "surface": "を",
+          "lemma": "を",
+          "reading": "ヲ",
+          "partOfSpeech": {
+            "raw": "助詞",
+            "translated": "particle"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        },
+        {
+          "surface": "食べ",
+          "lemma": "食べる",
+          "reading": "タベ",
+          "partOfSpeech": {
+            "raw": "動詞",
+            "translated": "verb"
+          },
+          "conjugationType": {
+            "raw": "下一段-バ行",
+            "translated": "Lower ichidan conjugation (ba-row)"
+          },
+          "conjugationForm": {
+            "raw": "未然形-一般",
+            "translated": "Irrealis form (general)"
+          }
+        },
+        {
+          "surface": "ない",
+          "lemma": "ない",
+          "reading": "ナイ",
+          "partOfSpeech": {
+            "raw": "助動詞",
+            "translated": "auxiliary"
+          },
+          "conjugationType": {
+            "raw": "助動詞-ナイ",
+            "translated": "Auxiliary (nai)"
+          },
+          "conjugationForm": {
+            "raw": "終止形-一般",
+            "translated": "Terminal form (general)"
+          }
+        },
+        {
+          "surface": "。",
+          "lemma": "。",
+          "reading": "*",
+          "partOfSpeech": {
+            "raw": "補助記号",
+            "translated": "supplementary symbol"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        }
+      ]
+    },
+    "s7": {
+      "content": "昨日は魚を食べなかった。",
+      "tokens": [
+        {
+          "surface": "昨日",
+          "lemma": "昨日",
+          "reading": "キノウ",
+          "partOfSpeech": {
+            "raw": "名詞",
+            "translated": "noun"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        },
+        {
+          "surface": "は",
+          "lemma": "は",
+          "reading": "ハ",
+          "partOfSpeech": {
+            "raw": "助詞",
+            "translated": "particle"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        },
+        {
+          "surface": "魚",
+          "lemma": "魚",
+          "reading": "サカナ",
+          "partOfSpeech": {
+            "raw": "名詞",
+            "translated": "noun"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        },
+        {
+          "surface": "を",
+          "lemma": "を",
+          "reading": "ヲ",
+          "partOfSpeech": {
+            "raw": "助詞",
+            "translated": "particle"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        },
+        {
+          "surface": "食べ",
+          "lemma": "食べる",
+          "reading": "タベ",
+          "partOfSpeech": {
+            "raw": "動詞",
+            "translated": "verb"
+          },
+          "conjugationType": {
+            "raw": "下一段-バ行",
+            "translated": "Lower ichidan conjugation (ba-row)"
+          },
+          "conjugationForm": {
+            "raw": "未然形-一般",
+            "translated": "Irrealis form (general)"
+          }
+        },
+        {
+          "surface": "なかっ",
+          "lemma": "ない",
+          "reading": "ナカッ",
+          "partOfSpeech": {
+            "raw": "助動詞",
+            "translated": "auxiliary"
+          },
+          "conjugationType": {
+            "raw": "助動詞-ナイ",
+            "translated": "Auxiliary (nai)"
+          },
+          "conjugationForm": {
+            "raw": "連用形-促音便",
+            "translated": "Continuative form (sokuonbin)"
+          }
+        },
+        {
+          "surface": "た",
+          "lemma": "た",
+          "reading": "タ",
+          "partOfSpeech": {
+            "raw": "助動詞",
+            "translated": "auxiliary"
+          },
+          "conjugationType": {
+            "raw": "助動詞-タ",
+            "translated": "Auxiliary (ta)"
+          },
+          "conjugationForm": {
+            "raw": "終止形-一般",
+            "translated": "Terminal form (general)"
+          }
+        },
+        {
+          "surface": "。",
+          "lemma": "。",
+          "reading": "*",
+          "partOfSpeech": {
+            "raw": "補助記号",
+            "translated": "supplementary symbol"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        }
+      ]
+    },
+    "s8": {
+      "content": "私は寿司を食べたい。",
+      "tokens": [
+        {
+          "surface": "私",
+          "lemma": "私-代名詞",
+          "reading": "ワタクシ",
+          "partOfSpeech": {
+            "raw": "代名詞",
+            "translated": "pronoun"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        },
+        {
+          "surface": "は",
+          "lemma": "は",
+          "reading": "ハ",
+          "partOfSpeech": {
+            "raw": "助詞",
+            "translated": "particle"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        },
+        {
+          "surface": "寿司",
+          "lemma": "寿司",
+          "reading": "スシ",
+          "partOfSpeech": {
+            "raw": "名詞",
+            "translated": "noun"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        },
+        {
+          "surface": "を",
+          "lemma": "を",
+          "reading": "ヲ",
+          "partOfSpeech": {
+            "raw": "助詞",
+            "translated": "particle"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        },
+        {
+          "surface": "食べ",
+          "lemma": "食べる",
+          "reading": "タベ",
+          "partOfSpeech": {
+            "raw": "動詞",
+            "translated": "verb"
+          },
+          "conjugationType": {
+            "raw": "下一段-バ行",
+            "translated": "Lower ichidan conjugation (ba-row)"
+          },
+          "conjugationForm": {
+            "raw": "連用形-一般",
+            "translated": "Continuative form (general)"
+          }
+        },
+        {
+          "surface": "たい",
+          "lemma": "たい",
+          "reading": "タイ",
+          "partOfSpeech": {
+            "raw": "助動詞",
+            "translated": "auxiliary"
+          },
+          "conjugationType": {
+            "raw": "助動詞-タイ",
+            "translated": "Auxiliary (tai)"
+          },
+          "conjugationForm": {
+            "raw": "終止形-一般",
+            "translated": "Terminal form (general)"
+          }
+        },
+        {
+          "surface": "。",
+          "lemma": "。",
+          "reading": "*",
+          "partOfSpeech": {
+            "raw": "補助記号",
+            "translated": "supplementary symbol"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        }
+      ]
+    },
+    "s9": {
+      "content": "昨日は寿司を食べたかった。",
+      "tokens": [
+        {
+          "surface": "昨日",
+          "lemma": "昨日",
+          "reading": "キノウ",
+          "partOfSpeech": {
+            "raw": "名詞",
+            "translated": "noun"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        },
+        {
+          "surface": "は",
+          "lemma": "は",
+          "reading": "ハ",
+          "partOfSpeech": {
+            "raw": "助詞",
+            "translated": "particle"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        },
+        {
+          "surface": "寿司",
+          "lemma": "寿司",
+          "reading": "スシ",
+          "partOfSpeech": {
+            "raw": "名詞",
+            "translated": "noun"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        },
+        {
+          "surface": "を",
+          "lemma": "を",
+          "reading": "ヲ",
+          "partOfSpeech": {
+            "raw": "助詞",
+            "translated": "particle"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        },
+        {
+          "surface": "食べ",
+          "lemma": "食べる",
+          "reading": "タベ",
+          "partOfSpeech": {
+            "raw": "動詞",
+            "translated": "verb"
+          },
+          "conjugationType": {
+            "raw": "下一段-バ行",
+            "translated": "Lower ichidan conjugation (ba-row)"
+          },
+          "conjugationForm": {
+            "raw": "未然形-一般",
+            "translated": "Irrealis form (general)"
+          }
+        },
+        {
+          "surface": "たかっ",
+          "lemma": "たい",
+          "reading": "タカッ",
+          "partOfSpeech": {
+            "raw": "助動詞",
+            "translated": "auxiliary"
+          },
+          "conjugationType": {
+            "raw": "助動詞-タイ",
+            "translated": "Auxiliary (tai)"
+          },
+          "conjugationForm": {
+            "raw": "連用形-促音便",
+            "translated": "Continuative form (sokuonbin)"
+          }
+        },
+        {
+          "surface": "た",
+          "lemma": "た",
+          "reading": "タ",
+          "partOfSpeech": {
+            "raw": "助動詞",
+            "translated": "auxiliary"
+          },
+          "conjugationType": {
+            "raw": "助動詞-タ",
+            "translated": "Auxiliary (ta)"
+          },
+          "conjugationForm": {
+            "raw": "終止形-一般",
+            "translated": "Terminal form (general)"
+          }
+        },
+        {
+          "surface": "。",
+          "lemma": "。",
+          "reading": "*",
+          "partOfSpeech": {
+            "raw": "補助記号",
+            "translated": "supplementary symbol"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        }
+      ]
+    },
+    "s10": {
+      "content": "パンを食べて。",
+      "tokens": [
+        {
+          "surface": "パン",
+          "lemma": "パン-pao",
+          "reading": "パン",
+          "partOfSpeech": {
+            "raw": "名詞",
+            "translated": "noun"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        },
+        {
+          "surface": "を",
+          "lemma": "を",
+          "reading": "ヲ",
+          "partOfSpeech": {
+            "raw": "助詞",
+            "translated": "particle"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        },
+        {
+          "surface": "食べ",
+          "lemma": "食べる",
+          "reading": "タベ",
+          "partOfSpeech": {
+            "raw": "動詞",
+            "translated": "verb"
+          },
+          "conjugationType": {
+            "raw": "下一段-バ行",
+            "translated": "Lower ichidan conjugation (ba-row)"
+          },
+          "conjugationForm": {
+            "raw": "連用形-一般",
+            "translated": "Continuative form (general)"
+          }
+        },
+        {
+          "surface": "て",
+          "lemma": "て",
+          "reading": "テ",
+          "partOfSpeech": {
+            "raw": "助詞",
+            "translated": "particle"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        },
+        {
+          "surface": "。",
+          "lemma": "。",
+          "reading": "*",
+          "partOfSpeech": {
+            "raw": "補助記号",
+            "translated": "supplementary symbol"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        }
+      ]
+    },
+    "s11": {
+      "content": "この本を読んで。",
+      "tokens": [
+        {
+          "surface": "この",
+          "lemma": "此の",
+          "reading": "コノ",
+          "partOfSpeech": {
+            "raw": "連体詞",
+            "translated": "adnominal"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        },
+        {
+          "surface": "本",
+          "lemma": "本",
+          "reading": "ホン",
+          "partOfSpeech": {
+            "raw": "名詞",
+            "translated": "noun"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        },
+        {
+          "surface": "を",
+          "lemma": "を",
+          "reading": "ヲ",
+          "partOfSpeech": {
+            "raw": "助詞",
+            "translated": "particle"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        },
+        {
+          "surface": "読ん",
+          "lemma": "読む",
+          "reading": "ヨン",
+          "partOfSpeech": {
+            "raw": "動詞",
+            "translated": "verb"
+          },
+          "conjugationType": {
+            "raw": "五段-マ行",
+            "translated": "Godan conjugation (ma-row)"
+          },
+          "conjugationForm": {
+            "raw": "連用形-撥音便",
+            "translated": "Continuative form (hatsuonbin)"
+          }
+        },
+        {
+          "surface": "で",
+          "lemma": "て",
+          "reading": "デ",
+          "partOfSpeech": {
+            "raw": "助詞",
+            "translated": "particle"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        },
+        {
+          "surface": "。",
+          "lemma": "。",
+          "reading": "*",
+          "partOfSpeech": {
+            "raw": "補助記号",
+            "translated": "supplementary symbol"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        }
+      ]
+    },
+    "s12": {
+      "content": "昨日、手紙を書いた。",
+      "tokens": [
+        {
+          "surface": "昨日",
+          "lemma": "昨日",
+          "reading": "キノウ",
+          "partOfSpeech": {
+            "raw": "名詞",
+            "translated": "noun"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        },
+        {
+          "surface": "、",
+          "lemma": "、",
+          "reading": "*",
+          "partOfSpeech": {
+            "raw": "補助記号",
+            "translated": "supplementary symbol"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        },
+        {
+          "surface": "手紙",
+          "lemma": "手紙",
+          "reading": "テガミ",
+          "partOfSpeech": {
+            "raw": "名詞",
+            "translated": "noun"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        },
+        {
+          "surface": "を",
+          "lemma": "を",
+          "reading": "ヲ",
+          "partOfSpeech": {
+            "raw": "助詞",
+            "translated": "particle"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        },
+        {
+          "surface": "書い",
+          "lemma": "書く",
+          "reading": "カイ",
+          "partOfSpeech": {
+            "raw": "動詞",
+            "translated": "verb"
+          },
+          "conjugationType": {
+            "raw": "五段-カ行",
+            "translated": "Godan conjugation (ka-row)"
+          },
+          "conjugationForm": {
+            "raw": "連用形-イ音便",
+            "translated": "Continuative form (i-onbin)"
+          }
+        },
+        {
+          "surface": "た",
+          "lemma": "た",
+          "reading": "タ",
+          "partOfSpeech": {
+            "raw": "助動詞",
+            "translated": "auxiliary"
+          },
+          "conjugationType": {
+            "raw": "助動詞-タ",
+            "translated": "Auxiliary (ta)"
+          },
+          "conjugationForm": {
+            "raw": "終止形-一般",
+            "translated": "Terminal form (general)"
+          }
+        },
+        {
+          "surface": "。",
+          "lemma": "。",
+          "reading": "*",
+          "partOfSpeech": {
+            "raw": "補助記号",
+            "translated": "supplementary symbol"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        }
+      ]
+    },
+    "s13": {
+      "content": "駅で友達を待った。",
+      "tokens": [
+        {
+          "surface": "駅",
+          "lemma": "駅",
+          "reading": "エキ",
+          "partOfSpeech": {
+            "raw": "名詞",
+            "translated": "noun"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        },
+        {
+          "surface": "で",
+          "lemma": "で",
+          "reading": "デ",
+          "partOfSpeech": {
+            "raw": "助詞",
+            "translated": "particle"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        },
+        {
+          "surface": "友達",
+          "lemma": "友達",
+          "reading": "トモダチ",
+          "partOfSpeech": {
+            "raw": "名詞",
+            "translated": "noun"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        },
+        {
+          "surface": "を",
+          "lemma": "を",
+          "reading": "ヲ",
+          "partOfSpeech": {
+            "raw": "助詞",
+            "translated": "particle"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        },
+        {
+          "surface": "待っ",
+          "lemma": "待つ",
+          "reading": "マッ",
+          "partOfSpeech": {
+            "raw": "動詞",
+            "translated": "verb"
+          },
+          "conjugationType": {
+            "raw": "五段-タ行",
+            "translated": "Godan conjugation (ta-row)"
+          },
+          "conjugationForm": {
+            "raw": "連用形-促音便",
+            "translated": "Continuative form (sokuonbin)"
+          }
+        },
+        {
+          "surface": "た",
+          "lemma": "た",
+          "reading": "タ",
+          "partOfSpeech": {
+            "raw": "助動詞",
+            "translated": "auxiliary"
+          },
+          "conjugationType": {
+            "raw": "助動詞-タ",
+            "translated": "Auxiliary (ta)"
+          },
+          "conjugationForm": {
+            "raw": "終止形-一般",
+            "translated": "Terminal form (general)"
+          }
+        },
+        {
+          "surface": "。",
+          "lemma": "。",
+          "reading": "*",
+          "partOfSpeech": {
+            "raw": "補助記号",
+            "translated": "supplementary symbol"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        }
+      ]
+    },
+    "s14": {
+      "content": "昨日、海で泳いだ。",
+      "tokens": [
+        {
+          "surface": "昨日",
+          "lemma": "昨日",
+          "reading": "キノウ",
+          "partOfSpeech": {
+            "raw": "名詞",
+            "translated": "noun"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        },
+        {
+          "surface": "、",
+          "lemma": "、",
+          "reading": "*",
+          "partOfSpeech": {
+            "raw": "補助記号",
+            "translated": "supplementary symbol"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        },
+        {
+          "surface": "海",
+          "lemma": "海",
+          "reading": "ウミ",
+          "partOfSpeech": {
+            "raw": "名詞",
+            "translated": "noun"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        },
+        {
+          "surface": "で",
+          "lemma": "で",
+          "reading": "デ",
+          "partOfSpeech": {
+            "raw": "助詞",
+            "translated": "particle"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        },
+        {
+          "surface": "泳い",
+          "lemma": "泳ぐ",
+          "reading": "オヨイ",
+          "partOfSpeech": {
+            "raw": "動詞",
+            "translated": "verb"
+          },
+          "conjugationType": {
+            "raw": "五段-ガ行",
+            "translated": "Godan conjugation (ga-row)"
+          },
+          "conjugationForm": {
+            "raw": "連用形-イ音便",
+            "translated": "Continuative form (i-onbin)"
+          }
+        },
+        {
+          "surface": "だ",
+          "lemma": "た",
+          "reading": "ダ",
+          "partOfSpeech": {
+            "raw": "助動詞",
+            "translated": "auxiliary"
+          },
+          "conjugationType": {
+            "raw": "助動詞-タ",
+            "translated": "Auxiliary (ta)"
+          },
+          "conjugationForm": {
+            "raw": "終止形-一般",
+            "translated": "Terminal form (general)"
+          }
+        },
+        {
+          "surface": "。",
+          "lemma": "。",
+          "reading": "*",
+          "partOfSpeech": {
+            "raw": "補助記号",
+            "translated": "supplementary symbol"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        }
+      ]
+    },
+    "s15": {
+      "content": "昨日、先生と話した。",
+      "tokens": [
+        {
+          "surface": "昨日",
+          "lemma": "昨日",
+          "reading": "キノウ",
+          "partOfSpeech": {
+            "raw": "名詞",
+            "translated": "noun"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        },
+        {
+          "surface": "、",
+          "lemma": "、",
+          "reading": "*",
+          "partOfSpeech": {
+            "raw": "補助記号",
+            "translated": "supplementary symbol"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        },
+        {
+          "surface": "先生",
+          "lemma": "先生",
+          "reading": "センセイ",
+          "partOfSpeech": {
+            "raw": "名詞",
+            "translated": "noun"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        },
+        {
+          "surface": "と",
+          "lemma": "と",
+          "reading": "ト",
+          "partOfSpeech": {
+            "raw": "助詞",
+            "translated": "particle"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        },
+        {
+          "surface": "話し",
+          "lemma": "話す",
+          "reading": "ハナシ",
+          "partOfSpeech": {
+            "raw": "動詞",
+            "translated": "verb"
+          },
+          "conjugationType": {
+            "raw": "五段-サ行",
+            "translated": "Godan conjugation (sa-row)"
+          },
+          "conjugationForm": {
+            "raw": "連用形-一般",
+            "translated": "Continuative form (general)"
+          }
+        },
+        {
+          "surface": "た",
+          "lemma": "た",
+          "reading": "タ",
+          "partOfSpeech": {
+            "raw": "助動詞",
+            "translated": "auxiliary"
+          },
+          "conjugationType": {
+            "raw": "助動詞-タ",
+            "translated": "Auxiliary (ta)"
+          },
+          "conjugationForm": {
+            "raw": "終止形-一般",
+            "translated": "Terminal form (general)"
+          }
+        },
+        {
+          "surface": "。",
+          "lemma": "。",
+          "reading": "*",
+          "partOfSpeech": {
+            "raw": "補助記号",
+            "translated": "supplementary symbol"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        }
+      ]
+    },
+    "s16": {
+      "content": "昨日、学校に行った。",
+      "tokens": [
+        {
+          "surface": "昨日",
+          "lemma": "昨日",
+          "reading": "キノウ",
+          "partOfSpeech": {
+            "raw": "名詞",
+            "translated": "noun"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        },
+        {
+          "surface": "、",
+          "lemma": "、",
+          "reading": "*",
+          "partOfSpeech": {
+            "raw": "補助記号",
+            "translated": "supplementary symbol"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        },
+        {
+          "surface": "学校",
+          "lemma": "学校",
+          "reading": "ガッコウ",
+          "partOfSpeech": {
+            "raw": "名詞",
+            "translated": "noun"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        },
+        {
+          "surface": "に",
+          "lemma": "に",
+          "reading": "ニ",
+          "partOfSpeech": {
+            "raw": "助詞",
+            "translated": "particle"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        },
+        {
+          "surface": "行っ",
+          "lemma": "行く",
+          "reading": "イッ",
+          "partOfSpeech": {
+            "raw": "動詞",
+            "translated": "verb"
+          },
+          "conjugationType": {
+            "raw": "五段-カ行",
+            "translated": "Godan conjugation (ka-row)"
+          },
+          "conjugationForm": {
+            "raw": "連用形-促音便",
+            "translated": "Continuative form (sokuonbin)"
+          }
+        },
+        {
+          "surface": "た",
+          "lemma": "た",
+          "reading": "タ",
+          "partOfSpeech": {
+            "raw": "助動詞",
+            "translated": "auxiliary"
+          },
+          "conjugationType": {
+            "raw": "助動詞-タ",
+            "translated": "Auxiliary (ta)"
+          },
+          "conjugationForm": {
+            "raw": "終止形-一般",
+            "translated": "Terminal form (general)"
+          }
+        },
+        {
+          "surface": "。",
+          "lemma": "。",
+          "reading": "*",
+          "partOfSpeech": {
+            "raw": "補助記号",
+            "translated": "supplementary symbol"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        }
+      ]
+    },
+    "s17": {
+      "content": "昨日、友達が来ました。",
+      "tokens": [
+        {
+          "surface": "昨日",
+          "lemma": "昨日",
+          "reading": "キノウ",
+          "partOfSpeech": {
+            "raw": "名詞",
+            "translated": "noun"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        },
+        {
+          "surface": "、",
+          "lemma": "、",
+          "reading": "*",
+          "partOfSpeech": {
+            "raw": "補助記号",
+            "translated": "supplementary symbol"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        },
+        {
+          "surface": "友達",
+          "lemma": "友達",
+          "reading": "トモダチ",
+          "partOfSpeech": {
+            "raw": "名詞",
+            "translated": "noun"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        },
+        {
+          "surface": "が",
+          "lemma": "が",
+          "reading": "ガ",
+          "partOfSpeech": {
+            "raw": "助詞",
+            "translated": "particle"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        },
+        {
+          "surface": "来",
+          "lemma": "来る",
+          "reading": "キ",
+          "partOfSpeech": {
+            "raw": "動詞",
+            "translated": "verb"
+          },
+          "conjugationType": {
+            "raw": "カ行変格",
+            "translated": "Kuru irregular conjugation"
+          },
+          "conjugationForm": {
+            "raw": "連用形-一般",
+            "translated": "Continuative form (general)"
+          }
+        },
+        {
+          "surface": "まし",
+          "lemma": "ます",
+          "reading": "マシ",
+          "partOfSpeech": {
+            "raw": "助動詞",
+            "translated": "auxiliary"
+          },
+          "conjugationType": {
+            "raw": "助動詞-マス",
+            "translated": "Auxiliary (masu)"
+          },
+          "conjugationForm": {
+            "raw": "連用形-一般",
+            "translated": "Continuative form (general)"
+          }
+        },
+        {
+          "surface": "た",
+          "lemma": "た",
+          "reading": "タ",
+          "partOfSpeech": {
+            "raw": "助動詞",
+            "translated": "auxiliary"
+          },
+          "conjugationType": {
+            "raw": "助動詞-タ",
+            "translated": "Auxiliary (ta)"
+          },
+          "conjugationForm": {
+            "raw": "終止形-一般",
+            "translated": "Terminal form (general)"
+          }
+        },
+        {
+          "surface": "。",
+          "lemma": "。",
+          "reading": "*",
+          "partOfSpeech": {
+            "raw": "補助記号",
+            "translated": "supplementary symbol"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        }
+      ]
+    },
+    "s18": {
+      "content": "昨日、宿題をしました。",
+      "tokens": [
+        {
+          "surface": "昨日",
+          "lemma": "昨日",
+          "reading": "キノウ",
+          "partOfSpeech": {
+            "raw": "名詞",
+            "translated": "noun"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        },
+        {
+          "surface": "、",
+          "lemma": "、",
+          "reading": "*",
+          "partOfSpeech": {
+            "raw": "補助記号",
+            "translated": "supplementary symbol"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        },
+        {
+          "surface": "宿題",
+          "lemma": "宿題",
+          "reading": "シュクダイ",
+          "partOfSpeech": {
+            "raw": "名詞",
+            "translated": "noun"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        },
+        {
+          "surface": "を",
+          "lemma": "を",
+          "reading": "ヲ",
+          "partOfSpeech": {
+            "raw": "助詞",
+            "translated": "particle"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        },
+        {
+          "surface": "し",
+          "lemma": "為る",
+          "reading": "シ",
+          "partOfSpeech": {
+            "raw": "動詞",
+            "translated": "verb"
+          },
+          "conjugationType": {
+            "raw": "サ行変格",
+            "translated": "Suru irregular conjugation"
+          },
+          "conjugationForm": {
+            "raw": "連用形-一般",
+            "translated": "Continuative form (general)"
+          }
+        },
+        {
+          "surface": "まし",
+          "lemma": "ます",
+          "reading": "マシ",
+          "partOfSpeech": {
+            "raw": "助動詞",
+            "translated": "auxiliary"
+          },
+          "conjugationType": {
+            "raw": "助動詞-マス",
+            "translated": "Auxiliary (masu)"
+          },
+          "conjugationForm": {
+            "raw": "連用形-一般",
+            "translated": "Continuative form (general)"
+          }
+        },
+        {
+          "surface": "た",
+          "lemma": "た",
+          "reading": "タ",
+          "partOfSpeech": {
+            "raw": "助動詞",
+            "translated": "auxiliary"
+          },
+          "conjugationType": {
+            "raw": "助動詞-タ",
+            "translated": "Auxiliary (ta)"
+          },
+          "conjugationForm": {
+            "raw": "終止形-一般",
+            "translated": "Terminal form (general)"
+          }
+        },
+        {
+          "surface": "。",
+          "lemma": "。",
+          "reading": "*",
+          "partOfSpeech": {
+            "raw": "補助記号",
+            "translated": "supplementary symbol"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        }
+      ]
+    },
+    "s19": {
+      "content": "昨日、日本語を勉強しました。",
+      "tokens": [
+        {
+          "surface": "昨日",
+          "lemma": "昨日",
+          "reading": "キノウ",
+          "partOfSpeech": {
+            "raw": "名詞",
+            "translated": "noun"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        },
+        {
+          "surface": "、",
+          "lemma": "、",
+          "reading": "*",
+          "partOfSpeech": {
+            "raw": "補助記号",
+            "translated": "supplementary symbol"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        },
+        {
+          "surface": "日本",
+          "lemma": "日本",
+          "reading": "ニッポン",
+          "partOfSpeech": {
+            "raw": "名詞",
+            "translated": "noun"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        },
+        {
+          "surface": "語",
+          "lemma": "語",
+          "reading": "ゴ",
+          "partOfSpeech": {
+            "raw": "名詞",
+            "translated": "noun"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        },
+        {
+          "surface": "を",
+          "lemma": "を",
+          "reading": "ヲ",
+          "partOfSpeech": {
+            "raw": "助詞",
+            "translated": "particle"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        },
+        {
+          "surface": "勉強",
+          "lemma": "勉強",
+          "reading": "ベンキョウ",
+          "partOfSpeech": {
+            "raw": "名詞",
+            "translated": "noun"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        },
+        {
+          "surface": "し",
+          "lemma": "為る",
+          "reading": "シ",
+          "partOfSpeech": {
+            "raw": "動詞",
+            "translated": "verb"
+          },
+          "conjugationType": {
+            "raw": "サ行変格",
+            "translated": "Suru irregular conjugation"
+          },
+          "conjugationForm": {
+            "raw": "連用形-一般",
+            "translated": "Continuative form (general)"
+          }
+        },
+        {
+          "surface": "まし",
+          "lemma": "ます",
+          "reading": "マシ",
+          "partOfSpeech": {
+            "raw": "助動詞",
+            "translated": "auxiliary"
+          },
+          "conjugationType": {
+            "raw": "助動詞-マス",
+            "translated": "Auxiliary (masu)"
+          },
+          "conjugationForm": {
+            "raw": "連用形-一般",
+            "translated": "Continuative form (general)"
+          }
+        },
+        {
+          "surface": "た",
+          "lemma": "た",
+          "reading": "タ",
+          "partOfSpeech": {
+            "raw": "助動詞",
+            "translated": "auxiliary"
+          },
+          "conjugationType": {
+            "raw": "助動詞-タ",
+            "translated": "Auxiliary (ta)"
+          },
+          "conjugationForm": {
+            "raw": "終止形-一般",
+            "translated": "Terminal form (general)"
+          }
+        },
+        {
+          "surface": "。",
+          "lemma": "。",
+          "reading": "*",
+          "partOfSpeech": {
+            "raw": "補助記号",
+            "translated": "supplementary symbol"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        }
+      ]
+    },
+    "s20": {
+      "content": "昨日、公園を散歩した。",
+      "tokens": [
+        {
+          "surface": "昨日",
+          "lemma": "昨日",
+          "reading": "キノウ",
+          "partOfSpeech": {
+            "raw": "名詞",
+            "translated": "noun"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        },
+        {
+          "surface": "、",
+          "lemma": "、",
+          "reading": "*",
+          "partOfSpeech": {
+            "raw": "補助記号",
+            "translated": "supplementary symbol"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        },
+        {
+          "surface": "公園",
+          "lemma": "公園",
+          "reading": "コウエン",
+          "partOfSpeech": {
+            "raw": "名詞",
+            "translated": "noun"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        },
+        {
+          "surface": "を",
+          "lemma": "を",
+          "reading": "ヲ",
+          "partOfSpeech": {
+            "raw": "助詞",
+            "translated": "particle"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        },
+        {
+          "surface": "散歩",
+          "lemma": "散歩",
+          "reading": "サンポ",
+          "partOfSpeech": {
+            "raw": "名詞",
+            "translated": "noun"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        },
+        {
+          "surface": "し",
+          "lemma": "為る",
+          "reading": "シ",
+          "partOfSpeech": {
+            "raw": "動詞",
+            "translated": "verb"
+          },
+          "conjugationType": {
+            "raw": "サ行変格",
+            "translated": "Suru irregular conjugation"
+          },
+          "conjugationForm": {
+            "raw": "連用形-一般",
+            "translated": "Continuative form (general)"
+          }
+        },
+        {
+          "surface": "た",
+          "lemma": "た",
+          "reading": "タ",
+          "partOfSpeech": {
+            "raw": "助動詞",
+            "translated": "auxiliary"
+          },
+          "conjugationType": {
+            "raw": "助動詞-タ",
+            "translated": "Auxiliary (ta)"
+          },
+          "conjugationForm": {
+            "raw": "終止形-一般",
+            "translated": "Terminal form (general)"
+          }
+        },
+        {
+          "surface": "。",
+          "lemma": "。",
+          "reading": "*",
+          "partOfSpeech": {
+            "raw": "補助記号",
+            "translated": "supplementary symbol"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        }
+      ]
+    },
+    "s21": {
+      "content": "駅で友達に会って。",
+      "tokens": [
+        {
+          "surface": "駅",
+          "lemma": "駅",
+          "reading": "エキ",
+          "partOfSpeech": {
+            "raw": "名詞",
+            "translated": "noun"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        },
+        {
+          "surface": "で",
+          "lemma": "で",
+          "reading": "デ",
+          "partOfSpeech": {
+            "raw": "助詞",
+            "translated": "particle"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        },
+        {
+          "surface": "友達",
+          "lemma": "友達",
+          "reading": "トモダチ",
+          "partOfSpeech": {
+            "raw": "名詞",
+            "translated": "noun"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        },
+        {
+          "surface": "に",
+          "lemma": "に",
+          "reading": "ニ",
+          "partOfSpeech": {
+            "raw": "助詞",
+            "translated": "particle"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        },
+        {
+          "surface": "会っ",
+          "lemma": "会う",
+          "reading": "アッ",
+          "partOfSpeech": {
+            "raw": "動詞",
+            "translated": "verb"
+          },
+          "conjugationType": {
+            "raw": "五段-ワア行",
+            "translated": "Godan conjugation (wa-row)"
+          },
+          "conjugationForm": {
+            "raw": "連用形-促音便",
+            "translated": "Continuative form (sokuonbin)"
+          }
+        },
+        {
+          "surface": "て",
+          "lemma": "て",
+          "reading": "テ",
+          "partOfSpeech": {
+            "raw": "助詞",
+            "translated": "particle"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        },
+        {
+          "surface": "。",
+          "lemma": "。",
+          "reading": "*",
+          "partOfSpeech": {
+            "raw": "補助記号",
+            "translated": "supplementary symbol"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        }
+      ]
+    },
+    "s22": {
+      "content": "先生は学生に本を読ませた。",
+      "tokens": [
+        {
+          "surface": "先生",
+          "lemma": "先生",
+          "reading": "センセイ",
+          "partOfSpeech": {
+            "raw": "名詞",
+            "translated": "noun"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        },
+        {
+          "surface": "は",
+          "lemma": "は",
+          "reading": "ハ",
+          "partOfSpeech": {
+            "raw": "助詞",
+            "translated": "particle"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        },
+        {
+          "surface": "学生",
+          "lemma": "学生",
+          "reading": "ガクセイ",
+          "partOfSpeech": {
+            "raw": "名詞",
+            "translated": "noun"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        },
+        {
+          "surface": "に",
+          "lemma": "に",
+          "reading": "ニ",
+          "partOfSpeech": {
+            "raw": "助詞",
+            "translated": "particle"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        },
+        {
+          "surface": "本",
+          "lemma": "本",
+          "reading": "ホン",
+          "partOfSpeech": {
+            "raw": "名詞",
+            "translated": "noun"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        },
+        {
+          "surface": "を",
+          "lemma": "を",
+          "reading": "ヲ",
+          "partOfSpeech": {
+            "raw": "助詞",
+            "translated": "particle"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        },
+        {
+          "surface": "読ま",
+          "lemma": "読む",
+          "reading": "ヨマ",
+          "partOfSpeech": {
+            "raw": "動詞",
+            "translated": "verb"
+          },
+          "conjugationType": {
+            "raw": "五段-マ行",
+            "translated": "Godan conjugation (ma-row)"
+          },
+          "conjugationForm": {
+            "raw": "未然形-一般",
+            "translated": "Irrealis form (general)"
+          }
+        },
+        {
+          "surface": "せ",
+          "lemma": "せる",
+          "reading": "セ",
+          "partOfSpeech": {
+            "raw": "助動詞",
+            "translated": "auxiliary"
+          },
+          "conjugationType": {
+            "raw": "下一段-サ行",
+            "translated": "Lower ichidan conjugation (sa-row)"
+          },
+          "conjugationForm": {
+            "raw": "連用形-一般",
+            "translated": "Continuative form (general)"
+          }
+        },
+        {
+          "surface": "た",
+          "lemma": "た",
+          "reading": "タ",
+          "partOfSpeech": {
+            "raw": "助動詞",
+            "translated": "auxiliary"
+          },
+          "conjugationType": {
+            "raw": "助動詞-タ",
+            "translated": "Auxiliary (ta)"
+          },
+          "conjugationForm": {
+            "raw": "終止形-一般",
+            "translated": "Terminal form (general)"
+          }
+        },
+        {
+          "surface": "。",
+          "lemma": "。",
+          "reading": "*",
+          "partOfSpeech": {
+            "raw": "補助記号",
+            "translated": "supplementary symbol"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        }
+      ]
+    },
+    "s23": {
+      "content": "私のケーキが弟に食べられた。",
+      "tokens": [
+        {
+          "surface": "私",
+          "lemma": "私-代名詞",
+          "reading": "ワタクシ",
+          "partOfSpeech": {
+            "raw": "代名詞",
+            "translated": "pronoun"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        },
+        {
+          "surface": "の",
+          "lemma": "の",
+          "reading": "ノ",
+          "partOfSpeech": {
+            "raw": "助詞",
+            "translated": "particle"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        },
+        {
+          "surface": "ケーキ",
+          "lemma": "ケーキ-cake",
+          "reading": "ケーキ",
+          "partOfSpeech": {
+            "raw": "名詞",
+            "translated": "noun"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        },
+        {
+          "surface": "が",
+          "lemma": "が",
+          "reading": "ガ",
+          "partOfSpeech": {
+            "raw": "助詞",
+            "translated": "particle"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        },
+        {
+          "surface": "弟",
+          "lemma": "弟",
+          "reading": "オトウト",
+          "partOfSpeech": {
+            "raw": "名詞",
+            "translated": "noun"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        },
+        {
+          "surface": "に",
+          "lemma": "に",
+          "reading": "ニ",
+          "partOfSpeech": {
+            "raw": "助詞",
+            "translated": "particle"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        },
+        {
+          "surface": "食べ",
+          "lemma": "食べる",
+          "reading": "タベ",
+          "partOfSpeech": {
+            "raw": "動詞",
+            "translated": "verb"
+          },
+          "conjugationType": {
+            "raw": "下一段-バ行",
+            "translated": "Lower ichidan conjugation (ba-row)"
+          },
+          "conjugationForm": {
+            "raw": "未然形-一般",
+            "translated": "Irrealis form (general)"
+          }
+        },
+        {
+          "surface": "られ",
+          "lemma": "られる",
+          "reading": "ラレ",
+          "partOfSpeech": {
+            "raw": "助動詞",
+            "translated": "auxiliary"
+          },
+          "conjugationType": {
+            "raw": "助動詞-レル",
+            "translated": "Auxiliary (reru)"
+          },
+          "conjugationForm": {
+            "raw": "連用形-一般",
+            "translated": "Continuative form (general)"
+          }
+        },
+        {
+          "surface": "た",
+          "lemma": "た",
+          "reading": "タ",
+          "partOfSpeech": {
+            "raw": "助動詞",
+            "translated": "auxiliary"
+          },
+          "conjugationType": {
+            "raw": "助動詞-タ",
+            "translated": "Auxiliary (ta)"
+          },
+          "conjugationForm": {
+            "raw": "終止形-一般",
+            "translated": "Terminal form (general)"
+          }
+        },
+        {
+          "surface": "。",
+          "lemma": "。",
+          "reading": "*",
+          "partOfSpeech": {
+            "raw": "補助記号",
+            "translated": "supplementary symbol"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        }
+      ]
+    },
+    "s24": {
+      "content": "私は野菜を食べさせられました。",
+      "tokens": [
+        {
+          "surface": "私",
+          "lemma": "私-代名詞",
+          "reading": "ワタクシ",
+          "partOfSpeech": {
+            "raw": "代名詞",
+            "translated": "pronoun"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        },
+        {
+          "surface": "は",
+          "lemma": "は",
+          "reading": "ハ",
+          "partOfSpeech": {
+            "raw": "助詞",
+            "translated": "particle"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        },
+        {
+          "surface": "野菜",
+          "lemma": "野菜",
+          "reading": "ヤサイ",
+          "partOfSpeech": {
+            "raw": "名詞",
+            "translated": "noun"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        },
+        {
+          "surface": "を",
+          "lemma": "を",
+          "reading": "ヲ",
+          "partOfSpeech": {
+            "raw": "助詞",
+            "translated": "particle"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        },
+        {
+          "surface": "食べ",
+          "lemma": "食べる",
+          "reading": "タベ",
+          "partOfSpeech": {
+            "raw": "動詞",
+            "translated": "verb"
+          },
+          "conjugationType": {
+            "raw": "下一段-バ行",
+            "translated": "Lower ichidan conjugation (ba-row)"
+          },
+          "conjugationForm": {
+            "raw": "未然形-一般",
+            "translated": "Irrealis form (general)"
+          }
+        },
+        {
+          "surface": "させ",
+          "lemma": "させる",
+          "reading": "サセ",
+          "partOfSpeech": {
+            "raw": "助動詞",
+            "translated": "auxiliary"
+          },
+          "conjugationType": {
+            "raw": "下一段-サ行",
+            "translated": "Lower ichidan conjugation (sa-row)"
+          },
+          "conjugationForm": {
+            "raw": "未然形-一般",
+            "translated": "Irrealis form (general)"
+          }
+        },
+        {
+          "surface": "られ",
+          "lemma": "られる",
+          "reading": "ラレ",
+          "partOfSpeech": {
+            "raw": "助動詞",
+            "translated": "auxiliary"
+          },
+          "conjugationType": {
+            "raw": "助動詞-レル",
+            "translated": "Auxiliary (reru)"
+          },
+          "conjugationForm": {
+            "raw": "連用形-一般",
+            "translated": "Continuative form (general)"
+          }
+        },
+        {
+          "surface": "まし",
+          "lemma": "ます",
+          "reading": "マシ",
+          "partOfSpeech": {
+            "raw": "助動詞",
+            "translated": "auxiliary"
+          },
+          "conjugationType": {
+            "raw": "助動詞-マス",
+            "translated": "Auxiliary (masu)"
+          },
+          "conjugationForm": {
+            "raw": "連用形-一般",
+            "translated": "Continuative form (general)"
+          }
+        },
+        {
+          "surface": "た",
+          "lemma": "た",
+          "reading": "タ",
+          "partOfSpeech": {
+            "raw": "助動詞",
+            "translated": "auxiliary"
+          },
+          "conjugationType": {
+            "raw": "助動詞-タ",
+            "translated": "Auxiliary (ta)"
+          },
+          "conjugationForm": {
+            "raw": "終止形-一般",
+            "translated": "Terminal form (general)"
+          }
+        },
+        {
+          "surface": "。",
+          "lemma": "。",
+          "reading": "*",
+          "partOfSpeech": {
+            "raw": "補助記号",
+            "translated": "supplementary symbol"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        }
+      ]
+    },
+    "s25": {
+      "content": "明日は公園に行こう。",
+      "tokens": [
+        {
+          "surface": "明日",
+          "lemma": "明日",
+          "reading": "アス",
+          "partOfSpeech": {
+            "raw": "名詞",
+            "translated": "noun"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        },
+        {
+          "surface": "は",
+          "lemma": "は",
+          "reading": "ハ",
+          "partOfSpeech": {
+            "raw": "助詞",
+            "translated": "particle"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        },
+        {
+          "surface": "公園",
+          "lemma": "公園",
+          "reading": "コウエン",
+          "partOfSpeech": {
+            "raw": "名詞",
+            "translated": "noun"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        },
+        {
+          "surface": "に",
+          "lemma": "に",
+          "reading": "ニ",
+          "partOfSpeech": {
+            "raw": "助詞",
+            "translated": "particle"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        },
+        {
+          "surface": "行こう",
+          "lemma": "行く",
+          "reading": "イコウ",
+          "partOfSpeech": {
+            "raw": "動詞",
+            "translated": "verb"
+          },
+          "conjugationType": {
+            "raw": "五段-カ行",
+            "translated": "Godan conjugation (ka-row)"
+          },
+          "conjugationForm": {
+            "raw": "意志推量形",
+            "translated": "Volitional form"
+          }
+        },
+        {
+          "surface": "。",
+          "lemma": "。",
+          "reading": "*",
+          "partOfSpeech": {
+            "raw": "補助記号",
+            "translated": "supplementary symbol"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        }
+      ]
+    },
+    "s26": {
+      "content": "早く行けば？",
+      "tokens": [
+        {
+          "surface": "早く",
+          "lemma": "早い",
+          "reading": "ハヤク",
+          "partOfSpeech": {
+            "raw": "形容詞",
+            "translated": "i-adjective"
+          },
+          "conjugationType": {
+            "raw": "形容詞",
+            "translated": "I-adjective conjugation"
+          },
+          "conjugationForm": {
+            "raw": "連用形-一般",
+            "translated": "Continuative form (general)"
+          }
+        },
+        {
+          "surface": "行け",
+          "lemma": "行く",
+          "reading": "イケ",
+          "partOfSpeech": {
+            "raw": "動詞",
+            "translated": "verb"
+          },
+          "conjugationType": {
+            "raw": "五段-カ行",
+            "translated": "Godan conjugation (ka-row)"
+          },
+          "conjugationForm": {
+            "raw": "仮定形-一般",
+            "translated": "Conditional form (general)"
+          }
+        },
+        {
+          "surface": "ば",
+          "lemma": "ば",
+          "reading": "バ",
+          "partOfSpeech": {
+            "raw": "助詞",
+            "translated": "particle"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        },
+        {
+          "surface": "？",
+          "lemma": "？",
+          "reading": "*",
+          "partOfSpeech": {
+            "raw": "補助記号",
+            "translated": "supplementary symbol"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        }
+      ]
+    },
+    "s27": {
+      "content": "私は一人で行ける。",
+      "tokens": [
+        {
+          "surface": "私",
+          "lemma": "私-代名詞",
+          "reading": "ワタクシ",
+          "partOfSpeech": {
+            "raw": "代名詞",
+            "translated": "pronoun"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        },
+        {
+          "surface": "は",
+          "lemma": "は",
+          "reading": "ハ",
+          "partOfSpeech": {
+            "raw": "助詞",
+            "translated": "particle"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        },
+        {
+          "surface": "一人",
+          "lemma": "一人",
+          "reading": "ヒトリ",
+          "partOfSpeech": {
+            "raw": "名詞",
+            "translated": "noun"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        },
+        {
+          "surface": "で",
+          "lemma": "で",
+          "reading": "デ",
+          "partOfSpeech": {
+            "raw": "助詞",
+            "translated": "particle"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        },
+        {
+          "surface": "行ける",
+          "lemma": "行く",
+          "reading": "イケル",
+          "partOfSpeech": {
+            "raw": "動詞",
+            "translated": "verb"
+          },
+          "conjugationType": {
+            "raw": "下一段-カ行",
+            "translated": "Lower ichidan conjugation (ka-row)"
+          },
+          "conjugationForm": {
+            "raw": "終止形-一般",
+            "translated": "Terminal form (general)"
+          }
+        },
+        {
+          "surface": "。",
+          "lemma": "。",
+          "reading": "*",
+          "partOfSpeech": {
+            "raw": "補助記号",
+            "translated": "supplementary symbol"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        }
+      ]
+    },
+    "s28": {
+      "content": "私は今、本を読んでいる。",
+      "tokens": [
+        {
+          "surface": "私",
+          "lemma": "私-代名詞",
+          "reading": "ワタクシ",
+          "partOfSpeech": {
+            "raw": "代名詞",
+            "translated": "pronoun"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        },
+        {
+          "surface": "は",
+          "lemma": "は",
+          "reading": "ハ",
+          "partOfSpeech": {
+            "raw": "助詞",
+            "translated": "particle"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        },
+        {
+          "surface": "今",
+          "lemma": "今",
+          "reading": "イマ",
+          "partOfSpeech": {
+            "raw": "名詞",
+            "translated": "noun"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        },
+        {
+          "surface": "、",
+          "lemma": "、",
+          "reading": "*",
+          "partOfSpeech": {
+            "raw": "補助記号",
+            "translated": "supplementary symbol"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        },
+        {
+          "surface": "本",
+          "lemma": "本",
+          "reading": "ホン",
+          "partOfSpeech": {
+            "raw": "名詞",
+            "translated": "noun"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        },
+        {
+          "surface": "を",
+          "lemma": "を",
+          "reading": "ヲ",
+          "partOfSpeech": {
+            "raw": "助詞",
+            "translated": "particle"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        },
+        {
+          "surface": "読ん",
+          "lemma": "読む",
+          "reading": "ヨン",
+          "partOfSpeech": {
+            "raw": "動詞",
+            "translated": "verb"
+          },
+          "conjugationType": {
+            "raw": "五段-マ行",
+            "translated": "Godan conjugation (ma-row)"
+          },
+          "conjugationForm": {
+            "raw": "連用形-撥音便",
+            "translated": "Continuative form (hatsuonbin)"
+          }
+        },
+        {
+          "surface": "で",
+          "lemma": "て",
+          "reading": "デ",
+          "partOfSpeech": {
+            "raw": "助詞",
+            "translated": "particle"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        },
+        {
+          "surface": "いる",
+          "lemma": "居る",
+          "reading": "イル",
+          "partOfSpeech": {
+            "raw": "動詞",
+            "translated": "verb"
+          },
+          "conjugationType": {
+            "raw": "上一段-ア行",
+            "translated": "Upper ichidan conjugation (a-row)"
+          },
+          "conjugationForm": {
+            "raw": "終止形-一般",
+            "translated": "Terminal form (general)"
+          }
+        },
+        {
+          "surface": "。",
+          "lemma": "。",
+          "reading": "*",
+          "partOfSpeech": {
+            "raw": "補助記号",
+            "translated": "supplementary symbol"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        }
+      ]
+    },
+    "s29": {
+      "content": "私はその時、本を読んでいました。",
+      "tokens": [
+        {
+          "surface": "私",
+          "lemma": "私-代名詞",
+          "reading": "ワタクシ",
+          "partOfSpeech": {
+            "raw": "代名詞",
+            "translated": "pronoun"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        },
+        {
+          "surface": "は",
+          "lemma": "は",
+          "reading": "ハ",
+          "partOfSpeech": {
+            "raw": "助詞",
+            "translated": "particle"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        },
+        {
+          "surface": "その",
+          "lemma": "其の",
+          "reading": "ソノ",
+          "partOfSpeech": {
+            "raw": "連体詞",
+            "translated": "adnominal"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        },
+        {
+          "surface": "時",
+          "lemma": "時",
+          "reading": "トキ",
+          "partOfSpeech": {
+            "raw": "名詞",
+            "translated": "noun"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        },
+        {
+          "surface": "、",
+          "lemma": "、",
+          "reading": "*",
+          "partOfSpeech": {
+            "raw": "補助記号",
+            "translated": "supplementary symbol"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        },
+        {
+          "surface": "本",
+          "lemma": "本",
+          "reading": "ホン",
+          "partOfSpeech": {
+            "raw": "名詞",
+            "translated": "noun"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        },
+        {
+          "surface": "を",
+          "lemma": "を",
+          "reading": "ヲ",
+          "partOfSpeech": {
+            "raw": "助詞",
+            "translated": "particle"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        },
+        {
+          "surface": "読ん",
+          "lemma": "読む",
+          "reading": "ヨン",
+          "partOfSpeech": {
+            "raw": "動詞",
+            "translated": "verb"
+          },
+          "conjugationType": {
+            "raw": "五段-マ行",
+            "translated": "Godan conjugation (ma-row)"
+          },
+          "conjugationForm": {
+            "raw": "連用形-撥音便",
+            "translated": "Continuative form (hatsuonbin)"
+          }
+        },
+        {
+          "surface": "で",
+          "lemma": "て",
+          "reading": "デ",
+          "partOfSpeech": {
+            "raw": "助詞",
+            "translated": "particle"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        },
+        {
+          "surface": "い",
+          "lemma": "居る",
+          "reading": "イ",
+          "partOfSpeech": {
+            "raw": "動詞",
+            "translated": "verb"
+          },
+          "conjugationType": {
+            "raw": "上一段-ア行",
+            "translated": "Upper ichidan conjugation (a-row)"
+          },
+          "conjugationForm": {
+            "raw": "連用形-一般",
+            "translated": "Continuative form (general)"
+          }
+        },
+        {
+          "surface": "まし",
+          "lemma": "ます",
+          "reading": "マシ",
+          "partOfSpeech": {
+            "raw": "助動詞",
+            "translated": "auxiliary"
+          },
+          "conjugationType": {
+            "raw": "助動詞-マス",
+            "translated": "Auxiliary (masu)"
+          },
+          "conjugationForm": {
+            "raw": "連用形-一般",
+            "translated": "Continuative form (general)"
+          }
+        },
+        {
+          "surface": "た",
+          "lemma": "た",
+          "reading": "タ",
+          "partOfSpeech": {
+            "raw": "助動詞",
+            "translated": "auxiliary"
+          },
+          "conjugationType": {
+            "raw": "助動詞-タ",
+            "translated": "Auxiliary (ta)"
+          },
+          "conjugationForm": {
+            "raw": "終止形-一般",
+            "translated": "Terminal form (general)"
+          }
+        },
+        {
+          "surface": "。",
+          "lemma": "。",
+          "reading": "*",
+          "partOfSpeech": {
+            "raw": "補助記号",
+            "translated": "supplementary symbol"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        }
+      ]
+    },
+    "s30": {
+      "content": "この本を読んでください。",
+      "tokens": [
+        {
+          "surface": "この",
+          "lemma": "此の",
+          "reading": "コノ",
+          "partOfSpeech": {
+            "raw": "連体詞",
+            "translated": "adnominal"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        },
+        {
+          "surface": "本",
+          "lemma": "本",
+          "reading": "ホン",
+          "partOfSpeech": {
+            "raw": "名詞",
+            "translated": "noun"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        },
+        {
+          "surface": "を",
+          "lemma": "を",
+          "reading": "ヲ",
+          "partOfSpeech": {
+            "raw": "助詞",
+            "translated": "particle"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        },
+        {
+          "surface": "読ん",
+          "lemma": "読む",
+          "reading": "ヨン",
+          "partOfSpeech": {
+            "raw": "動詞",
+            "translated": "verb"
+          },
+          "conjugationType": {
+            "raw": "五段-マ行",
+            "translated": "Godan conjugation (ma-row)"
+          },
+          "conjugationForm": {
+            "raw": "連用形-撥音便",
+            "translated": "Continuative form (hatsuonbin)"
+          }
+        },
+        {
+          "surface": "で",
+          "lemma": "て",
+          "reading": "デ",
+          "partOfSpeech": {
+            "raw": "助詞",
+            "translated": "particle"
+          },
+          "conjugationType": {
+            "raw": "*",
+            "translated": null
+          },
+          "conjugationForm": {
+            "raw": "*",
+            "translated": null
+          }
+        },
+        {
+          "surface": "ください",
+          "lemma": "下さる",
+          "reading": "クダサイ",
+          "partOfSpeech": {
+            "raw": "動詞",
+            "translated": "verb"
+          },
+          "conjugationType": {
+            "raw": "五段-ラ行",
+            "translated": "Godan conjugation (ra-row)"
+          },
+          "conjugationForm": {
+            "raw": "命令形",
+            "translated": "Imperative form"
           }
         },
         {
