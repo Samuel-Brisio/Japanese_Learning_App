@@ -2,6 +2,8 @@ import { ReaderTextCard } from "../components/ReaderTextCard";
 import { useReaderTexts } from "../hooks/useReaderTexts";
 import { Link } from "react-router";
 
+import "./ReaderCatalogPage.css";
+
 export function ReaderCatalogPage() {
   let userId = "fb37613b-82e0-4b79-87a5-eae7ec577b5e";
   const { data, isPending, isError, error } = useReaderTexts(userId);
@@ -23,11 +25,14 @@ export function ReaderCatalogPage() {
   }
 
   return (
-    <div>
-      <h1>Reader Catalog</h1>
-      {data.texts.map((text) => (
-        <ReaderTextCard key={text.id} text={text} />
-      ))}
+    <div className="reader-catalog-page">
+      <h1 className="catalog-title">Reading Catalog</h1>
+      <p className="catalog-description">Explore texts in Japanese and practice your reading.</p>
+      <div className="reader-texts-display">
+        {data.texts.map((text) => (
+          <ReaderTextCard key={text.id} text={text} />
+        ))}
+      </div>
     </div>
   );
 }

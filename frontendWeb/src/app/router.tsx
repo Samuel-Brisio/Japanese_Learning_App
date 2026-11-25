@@ -2,10 +2,7 @@ import { createBrowserRouter, Navigate, Outlet } from "react-router-dom";
 
 import { ReaderTextPage } from "../features/reader/pages/ReaderTextPage";
 import { ReaderCatalogPage } from "../features/reader/pages/ReaderCatalogPage";
-
-function AppLayout() {
-  return <Outlet />;
-}
+import { AppLayout } from "./layouts/AppLayout";
 
 export const router = createBrowserRouter([
   {

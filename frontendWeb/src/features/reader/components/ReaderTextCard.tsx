@@ -9,9 +9,12 @@ interface ReaderTextCardProps {
 export function ReaderTextCard({ text }: ReaderTextCardProps) {
   return (
     <Link to={`/texts/${text.id}`} className="reader-text-card">
-      <h3>{text.title}</h3>
-      {text.difficultyLevel && <p>Difficulty: {text.difficultyLevel}</p>}
-      {text.description && <p>Description: {text.description}</p>}
+      <img src={"src/assets/text_card_place_holder.png"} alt={text.title} className="reader-text-card-image" />
+      <div className="reader-text-card-content">
+        <h3 className="reader-text-card-title">{text.title}</h3>
+        {text.difficultyLevel && <p className="reader-text-card-difficulty">Difficulty: {text.difficultyLevel}</p>}
+        {text.description && <p className="reader-text-card-description">Description: {text.description}</p>}
+      </div>
     </Link>
   );
 }

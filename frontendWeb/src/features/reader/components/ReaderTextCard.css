@@ -1,10 +1,13 @@
 .reader-text-card {
-  display: block;
-  padding: 20px;
-  margin: 10px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-sm);
+  padding: 0px;
+  margin: 10px 0px;
   background: white;
-  border: 1px solid #e5e7eb;
+  /* border: 1px solid #070a0f; */
   border-radius: 12px;
+  max-width: 25vmax;
 
   /* Remove default link styling */
   text-decoration: none;
@@ -22,4 +25,38 @@
 .reader-text-card:focus-visible {
   outline: 2px solid #2563eb;
   outline-offset: 3px;
+}
+
+.reader-text-card-image {
+  width: 100%;
+  height: auto;
+  max-height: 56.25vmax; /* 16:9 aspect ratio */
+  object-fit: cover;
+  border-radius: var(--border-radius);
+}
+
+.reader-text-card-content {
+  padding: 0 var(--spacing-md);
+  display: flex;
+  flex-direction: column;
+}
+
+.reader-text-card-title {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: var(--color-text);
+  margin: 5px 0;
+  padding: 0 5px;
+}
+
+.reader-text-card-difficulty {
+  font-size: 0.9rem;
+  color: var(--color-text);
+  margin: 0;
+}
+
+.reader-text-card-description {
+  font-size: 0.9rem;
+  color: var(--color-text);
+  margin: 0;
 }

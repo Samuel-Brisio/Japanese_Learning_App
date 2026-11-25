@@ -1,0 +1,28 @@
+.reader-catalog-page {
+  background-color: var(--color-surface);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  width: 100%;
+  height: auto;
+}
+
+.catalog-title {
+  padding-left: var(--spacing-lg);
+  margin-bottom: var(--spacing-sm);
+}
+
+.catalog-description {
+  padding-left: var(--spacing-lg);
+  margin-bottom: var(--spacing-md);
+  margin-top: 0;
+}
+
+.reader-texts-display {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: var(--spacing-md);
+  padding: var(--spacing-md);
+}
