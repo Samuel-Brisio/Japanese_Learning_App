@@ -5,6 +5,8 @@
   /* padding: 2px 4px; */
   border-radius: 4px;
   transition: background-color 0.2s ease, box-shadow 0.2s ease;
+  border-color: transparent;
+  background-color: transparent;
 }
 
 .reader-word:hover {

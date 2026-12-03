@@ -1,5 +1,4 @@
 .reader-catalog-page {
-  background-color: var(--color-surface);
   display: flex;
   flex-direction: column;
   justify-content: flex-start;

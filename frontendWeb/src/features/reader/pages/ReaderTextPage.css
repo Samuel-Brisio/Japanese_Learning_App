@@ -3,6 +3,7 @@
   flex-direction: column;
   flex-wrap: wrap;
   /* height: 100%; */
+  width: 100%;
 }
 
 .reader-header {
@@ -17,12 +18,14 @@
 .reader-content {
     display: flex;
     flex-direction: row;
+    justify-content: space-between;
 }
 
 .reader-text {
     flex: 1;
     min-width: 0;
     overflow-y: auto;
+    font-size: 1.6rem;
 }
 
 .reader-sidebar {

@@ -47,10 +47,6 @@ export function ReaderTextPage() {
 
   return (
     <div  className="reader-layout">
-      {/* Display a link back to the catalog. */}
-      <div className="back-to-catalog">
-        <Link to="/texts">Back to Catalog</Link>
-      </div>
       <header className="reader-header">
         {/* Display the text title. */}
         <h1>{data.text.title.content}</h1>
