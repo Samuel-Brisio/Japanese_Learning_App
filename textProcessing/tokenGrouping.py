@@ -36,6 +36,12 @@ def isParticle(token: dict, particle: str = '') -> bool:
         return token['partOfSpeech']['translated'] == 'particle' and token['surface'] == particle
     return token['partOfSpeech']['translated'] == 'particle'
 
+def isNoun(token: dict) -> bool:
+    return token['partOfSpeech']['translated'] == 'noun'
+
+def isSuffix(token: dict) -> bool:
+    return token['partOfSpeech']['translated'] == 'suffix'
+
 def verb_grouping(idx, tokensList):
     tokensGroup = [tokensList[idx]]
 
@@ -52,10 +58,26 @@ def verb_grouping(idx, tokensList):
 
     return tokensGroup
 
+def noun_grouping(idx, tokensList):
+    tokensGroup = [tokensList[idx]]
+
+    if idx + 1 >= len(tokensList): 
+        return tokensGroup
+    if isNoun(tokensList[idx + 1]):
+        tokensGroup.extend(noun_grouping(idx + 1, tokensList))
+        return tokensGroup
+    if isSuffix(tokensList[idx + 1]):
+        while idx + 1 < len(tokensList) and isSuffix(tokensList[idx + 1]):
+            tokensGroup.append(tokensList[idx + 1])
+            idx += 1
+        return tokensGroup
+    return tokensGroup
+
 def join_grouped_tokens(groupedTokens):
     joinDict = {
         "surface": "".join([token['surface'] for token in groupedTokens]),
-        "Lemma": groupedTokens[0]['lemma'],
+        "lemma": groupedTokens[0]['lemma'],
+        "reading": "".join([token['reading'] for token in groupedTokens]),
         "components": groupedTokens,
     }
     return joinDict

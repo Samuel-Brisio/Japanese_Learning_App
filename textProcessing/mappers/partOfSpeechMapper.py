@@ -13,3 +13,19 @@ partOfSpeechMapper = {
     "接頭辞": "prefix",
     "代名詞": 'pronoun',
 }
+
+partOfSpeechTypeMapper = {
+    "noun": "word",
+    "verb": "word",
+    "i-adjective": "word",
+    "adverb": "word",
+    "particle": "particle",
+    "auxiliary": "particle",
+    "adnominal": "word",
+    "conjunction": "particle",
+    "interjection": "word",
+    "supplementary symbol": "punctuation",
+    "suffix": "word",
+    "prefix": "word",
+    "pronoun": "word",
+}
