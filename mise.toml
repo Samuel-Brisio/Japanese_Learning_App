@@ -1,0 +1,68 @@
+
+[tools]
+node = "24.22.0"
+python = "3.14.4"
+uv = "0.13.15"
+
+[tasks."install:backend"]
+description = "Install backend dependencies"
+dir = "backend"
+run = "npm ci"
+
+[tasks."install:frontend"]
+description = "Install frontend dependencies"
+dir = "frontendWeb"
+run = "npm ci"
+
+[tasks."install:text"]
+description = "Install text processing dependencies"
+dir = "textProcessing"
+run = "uv sync"
+
+[tasks."install:dictionary"]
+description = "Download the UniDic Japanese dictionary"
+dir = "textProcessing"
+depends = ["install:text"]
+run = "uv run python -m unidic download"
+
+[tasks.setup]
+description = "Install all project dependencies"
+depends = [
+    "install:backend",
+    "install:frontend",
+    "install:dictionary"
+]
+
+[tasks.backend]
+description = "Start the backend development server"
+dir = "backend"
+run = "npm run start:dev"
+
+[tasks.frontend]
+description = "Start the frontend development server"
+dir = "frontendWeb"
+run = "npm run dev"
+
+[tasks.dev]
+description = "Start backend and frontend development servers"
+depends = ["backend", "frontend"]
+
+[tasks."test:text"]
+description = "Run text processing tests"
+dir = "textProcessing"
+run = "uv run python -m pytest"
+
+[tasks."db:generate"]
+description = "Generate Prisma client"
+dir = "backend"
+run = "npx prisma generate"
+
+[tasks."db:migrate"]
+description = "Apply database migrations"
+dir = "backend"
+run = "npx prisma migrate deploy"
+
+[tasks."db:studio"]
+description = "Open Prisma Studio"
+dir = "backend"
+run = "npx prisma studio"

@@ -1,0 +1,17 @@
+
+[project]
+name = "text-processing"
+version = "0.1.0"
+description = "Japanese text processing and morphological analysis"
+requires-python = ">=3.14.4,<3.15"
+
+dependencies = [
+    "fugashi==1.5.2",
+    "unidic==1.1.0",
+    "requests==2.34.2",
+]
+
+[dependency-groups]
+dev = [
+    "pytest==9.2.0",
+]
