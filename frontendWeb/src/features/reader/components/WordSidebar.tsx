@@ -21,7 +21,7 @@ export function WordSidebar( { word, onClose }: WordSidebarProps) {
                 <p>Verb · Polite past tense</p>
                 <div>
                     <p> Dictionary definition</p>
-                    <p>食べる (たべる) - to eat</p>
+                    <p>{word.lemma} (たべる) - to eat</p>
                 </div>
             </section>
             <section>

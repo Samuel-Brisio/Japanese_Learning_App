@@ -4,6 +4,7 @@ export interface ReaderWordElement {
   reading?: string;
   wordId?: string;
   canonicalWordId?: string;
+  lemma?: string;
 }
 
 export interface ReaderNonWordElement {
