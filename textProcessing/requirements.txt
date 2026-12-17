@@ -1,0 +1,15 @@
+certifi==2026.11.20
+charset-normalizer==3.5.2
+fugashi==1.5.2
+idna==3.20
+iniconfig==2.3.1
+packaging==26.3
+plac==1.4.7
+pluggy==1.7.0
+Pygments==2.21.0
+pytest==9.2.0
+requests==2.34.2
+tqdm==4.70.1
+unidic==1.1.0
+urllib3==2.8.0
+wasabi==0.10.1
