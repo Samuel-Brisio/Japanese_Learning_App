@@ -1,44 +1,81 @@
-# Artefatos do Projeto — Japanese Learning Assistant
+# Japanese Learning App
 
-Este índice aponta para os documentos de referência do MVP. Os artefatos distinguem decisões aceitas de detalhes ainda pendentes; os exemplos de API são propostas até serem formalizados como schemas executáveis.
+Web app for learning Japanese by reading. Texts go through a morphological analysis pipeline and are displayed with furigana, and each word can be selected to see its details.
 
-## Documentos
+**Status:** in active development.
 
-- [`Modules.md`](Modules.md) — responsabilidades, limites e contratos conceituais entre Account, Reader, Learning e Processing.
-- [`Architectures.md`](Architectures.md) — decisões arquiteturais (ADRs), stack, princípios e justificativas.
-- [`DataModel.md`](DataModel.md) — tabelas, campos, cardinalidades, constraints, índices e idempotência.
-- [`CommunicationContract.md`](CommunicationContract.md) — payloads, resultados, estados, retries, erros e publicação.
-- [`ImplementationPlan.md`](ImplementationPlan.md) — escopo do MVP, sequência de implementação, checklist e decisões adiadas.
+<!-- Add a screenshot of the reading page here:
+![Reading page](docs/images/reader.png)
+-->
 
-## Fonte de verdade por assunto
+## Features
 
-| Assunto | Documento principal |
-|---|---|
-| Responsabilidade de módulo | `Modules.md` |
-| Decisão e justificativa arquitetural | `Architectures.md` |
-| Tabelas e relacionamentos | `DataModel.md` |
-| Contrato de comunicação e publicação | `CommunicationContract.md` |
-| Próximas tarefas e progresso | `ImplementationPlan.md` |
+**Available**
+- Text catalog and reading page
+- Furigana shown above words that contain kanji
+- Word selection with reading details
+- Morphological analysis and grouping of verbs and nouns
+- API to publish and retrieve processed texts
 
-Quando houver divergência, atualizar o documento proprietário do assunto e os demais documentos afetados na mesma revisão. Evitar copiar grandes trechos de um documento para outro; usar referências cruzadas.
+**Planned**
+- Dictionary meanings and examples (the sidebar currently shows placeholder content)
+- User accounts and authentication
+- Personal vocabulary and spaced repetition
 
+## Architecture
 
+```mermaid
+flowchart LR
+    Raw[Japanese text] --> Processing[Text processing<br>Python + fugashi]
+    Processing -->|HTTP| API[Back end<br>NestJS]
+    API --> DB[(PostgreSQL)]
+    Web[Front end<br>React] -->|HTTP| API
+```
 
-# Frontend stack decisions
-## React
-Build the user interface
+| Folder | Contents | Technologies |
+|---|---|---|
+| `backend/` | REST API, organized as a modular monolith | NestJS, TypeScript, Prisma, PostgreSQL |
+| `frontendWeb/` | Web client | React, Vite, TanStack Query, React Router |
+| `textProcessing/` | Morphological analysis and token grouping | Python, fugashi, UniDic |
+| `docs/` | Architecture, data model, and planning | |
 
-## TypeScript
-Type-safe components and API contracts
+## API
 
-## Vite
-Development server and production build
+| Method | Route | Description |
+|---|---|---|
+| `GET` | `/reader/texts?userId=` | Lists a user's texts |
+| `GET` | `/reader/texts/:textId?userId=` | Returns a text |
+| `POST` | `/internal/api/v1/reader/texts/publication` | Receives a processed text |
 
-## React Router
-Navigate between the text list and reading page
+## Tests
 
-## TanStack Query
-Fetch API data and handle loading, caching, and errors
+**Back end** (Node.js 22.12 or later):
 
-## CSS Modules or regular CSS
-Simple styling, without adding a UI framework yet
+```bash
+cd backend
+npm install
+npm test
+```
+
+**Text processing** (the UniDic dictionary is a separate, large download):
+
+```bash
+cd textProcessing
+pip install -r requirements.txt
+python -m unidic download
+python -m pytest
+```
+
+## Documentation
+
+The documents below are in Portuguese.
+
+- [Modules](docs/Modules.md): responsibilities and boundaries
+- [Architecture decisions](docs/Architectures.md): stack and rationale
+- [Data model](docs/DataModel.md): tables, constraints, and indexes
+- [Communication contract](docs/CommunicationContract.md): payloads, states, and errors
+- [Implementation plan](docs/ImplementationPlan.md): MVP scope and next steps
+
+## License
+
+[GPL-3.0](LICENSE)
